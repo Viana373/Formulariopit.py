@@ -42,7 +42,7 @@ app_nome.place(x=10, y=20)
 
 l_nome = Label(frame_baixo, text='NOME*', anchor=NW, font=('Ivy 10 bold'), fg=co6, bg=co4, relief='flat')
 l_nome.place(x=10, y=10)
-
+teste doe autor
 
 
 
