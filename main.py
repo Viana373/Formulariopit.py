@@ -1,7 +1,7 @@
 #criando o front
 from tkinter import *
 #importando TKCALENDAR (KAROL)
-from tkcalendar import calendar, DataEntry
+from tkcalendar import Calendar, DateEntry
 
 
 ######### CORES ########
@@ -66,8 +66,8 @@ phone_nome.place(x=15, y=160)
 #data # biblioteca externa (KAROL)
 dat_nome = Label(frame_baixo, text='DATA*', anchor=NW, font=('Ivy 10 bold'), fg=co6, bg=co5, relief='flat')
 dat_nome.place(x=10, y=190)
-dat_nome = DataEntryy(frame_baixo,width=12, justify='left', relief='solid')
-dat_nome.place(x=15, y=40)
+dat_nome = DateEntry(frame_baixo,width=12, background='darkblue', foreground='white', borderwidth=2, year=2026)
+dat_nome.place(x=15, y=220)
 
 
 #estado
