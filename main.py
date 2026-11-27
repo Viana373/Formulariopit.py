@@ -40,13 +40,44 @@ app_nome.place(x=10, y=20)
 
 ######### caixas de respostas ########## (DÂMARIS)
 
-l_nome = Label(frame_baixo, text='NOME*', anchor=NW, font=('Ivy 10 bold'), fg=co6, bg=co4, relief='flat')
+###nome###
+
+l_nome = Label(frame_baixo, text='NOME*', anchor=NW, font=('Ivy 10 bold'), fg=co6, bg=co5, relief='flat')
 l_nome.place(x=10, y=10)
-teste doe autor
+e_nome = Entry(frame_baixo,width=45, justify='left', relief='solid')
+e_nome.place(x=15, y=40)
+
+##email##
+l_email = Label(frame_baixo, text='E-MAIL*', anchor=NW, font=('Ivy 10 bold'), fg=co6, bg=co5, relief='flat')
+l_email.place(x=10, y=70)
+e_email = Entry(frame_baixo,width=45, justify='left', relief='solid')
+e_email.place(x=15, y=100)
+
+#telefone
+phone_nome = Label(frame_baixo, text='TELEFONE*', anchor=NW, font=('Ivy 10 bold'), fg=co6, bg=co5, relief='flat')
+phone_nome.place(x=10, y=130)
+phone_nome = Entry(frame_baixo,width=45, justify='left', relief='solid')
+phone_nome.place(x=15, y=160)
+
+
+#data
+dat_nome = Label(frame_baixo, text='DATA*', anchor=NW, font=('Ivy 10 bold'), fg=co6, bg=co5, relief='flat')
+dat_nome.place(x=10, y=10)
+dat_nome = Entry(frame_baixo,width=45, justify='left', relief='solid')
+dat_nome.place(x=15, y=180)
+
+
+#estado
+estad_nome = Label(frame_baixo, text='NOME*', anchor=NW, font=('Ivy 10 bold'), fg=co6, bg=co5, relief='flat')
+estad_nome.place(x=10, y=10)
+estad_nome = Entry(frame_baixo,width=45, justify='left', relief='solid')
+estad_nome.place(x=15, y=220)
+
+
+
 
 
 
 
 janela.mainloop()
-
 
