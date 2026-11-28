@@ -69,12 +69,12 @@ dat_nome.place(x=10, y=190)
 dat_nome = DateEntry(frame_baixo,width=12, background='darkblue', foreground='white', borderwidth=2, year=2026)
 dat_nome.place(x=15, y=220)
 
+#ESTADO (DAMARIS)
+l_estado = Label(frame_baixo, text='ESTADO', anchor=NW, font=('Ivy 10 bold'), fg=co6, bg=co5, relief='flat')
+l_estado.place(x=160, y=190)
+l_estado = Entry(frame_baixo,width=20, justify='left', relief='solid')
+l_estado.place(x=160, y=220)
 
-#estado
-estad_nome = Label(frame_baixo, text='NOME*', anchor=NW, font=('Ivy 10 bold'), fg=co6, bg=co5, relief='flat')
-estad_nome.place(x=10, y=10)
-estad_nome = Entry(frame_baixo,width=45, justify='left', relief='solid')
-estad_nome.place(x=15, y=220)
 
 
 
