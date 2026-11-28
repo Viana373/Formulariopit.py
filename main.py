@@ -13,10 +13,11 @@ co5 = "#FFFFFF" # branco
 co6 = "#000000" #preto 
 co7 = "#808080" #cinza
 
+
+
 ######### Criando janela de formulário ######## (KAROL)
-
-
-
+#bg é a cor de fundo
+#fg seria a cor da fonte 
 
 janela = Tk()
 janela.title("") #por o título da janela, de que vai ser o formulário
@@ -87,15 +88,16 @@ l_sobre.place(x=15, y=290)
 
 ############### INSERINDO BOTÕES ############# (KAROL)
 #botão inserir
-b_inserir = Button(frame_baixo, text= 'INSERIR', width=10, font=('Ivy 9 bold'), bg=co3, relief='raised', overrelif= 'RIDGE')
+b_inserir=Button(frame_baixo, text='INSERIR', width=10, font=('Ivy 9 bold'), bg=co3, relief='raised', overrelief='ridge')
 b_inserir.place(x=15, y=340)
 
 #botão atualizar
-b_atualizar = Button(frame_baixo, text= 'INSERIR', width=10, font=('Ivy 9 bold'), bg=co3, relief='raised', overrelif= 'RIDGE')
-b_atualizar.place(x=15, y=340)
+b_atualizar=Button(frame_baixo, text='ATUALIZAR', width=10, font=('Ivy 9 bold'), bg=co2, relief='raised', overrelief='ridge')
+b_atualizar.place(x=105, y=340)
 
-
-
+#botão deletar
+b_deletar=Button(frame_baixo, text='DELETAR', width=10, font=('Ivy 9 bold'), bg=co7, relief='raised', overrelief='ridge')
+b_deletar.place(x=195, y=340)
 
 
 
