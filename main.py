@@ -76,7 +76,11 @@ l_estado = Entry(frame_baixo,width=20, justify='left', relief='solid')
 l_estado.place(x=160, y=220)
 
 
-
+#SOBRE (DAMARIS)
+l_sobre = Label(frame_baixo, text='INFORMAÇÃO EXTRA', anchor=NW, font=('Ivy 10 bold'), fg=co6, bg=co5, relief='flat')
+l_sobre.place(x=15, y=260)
+l_sobre = Entry(frame_baixo,width=45, justify='left', relief='solid')
+l_sobre.place(x=15, y=290)
 
 
 
