@@ -100,7 +100,7 @@ b_deletar=Button(frame_baixo, text='DELETAR', width=10, font=('Ivy 9 bold'), bg=
 b_deletar.place(x=195, y=340)
 
 
-####################### FRAME DIREITO #######################
+####################### FRAME DIREITO ####################### (KAROL)
 lista = [[1,'Joao Futi Muanda', 'joao@mail.com', 123456789, "12/19/2010", 'Normal', 'gostaria de o consultar pessoalmente'],
 [2,'Fortnato Mpngo', 'joao@mail.com', 123456789, "12/19/2010", 'Normal', 'gostaria de o consultar pessoalmente'],
 [3,'Usando Python', 'joao@mail.com', 123456789, "12/19/2010", 'Normal', 'gostaria de o consultar pessoalmente'],
@@ -138,6 +138,7 @@ for col in tabela_head:
     n+=1
 for item in lista:
     tree.insert('', 'end', values=item)
+
 
 
 
