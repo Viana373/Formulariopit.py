@@ -85,6 +85,36 @@ l_sobre.place(x=15, y=290)
 
 
 
+############### INSERINDO BOTÕES ############# (KAROL)
+#botão inserir
+b_inserir = Button(frame_baixo, text= 'INSERIR', width=10, font=('Ivy 9 bold'), bg=co3, relief='raised', overrelif= 'RIDGE')
+b_inserir.place(x=15, y=340)
+
+#botão atualizar
+b_atualizar = Button(frame_baixo, text= 'INSERIR', width=10, font=('Ivy 9 bold'), bg=co3, relief='raised', overrelif= 'RIDGE')
+b_atualizar.place(x=15, y=340)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 janela.mainloop()
 
