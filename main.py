@@ -50,12 +50,12 @@ app_nome.place(x=10, y=20)
 
 ####função inserir, fazer as caixas de respostas funcionar (KAROL)
 def inserir():
-    nome = e_nome.get
-    email = e_email.get
-    telefone = phone_nome.get
-    dia = l_data.get 
-    estado = l_estado.get
-    assunto = l_sobre.get
+    nome = e_nome.get()
+    email = e_email.get()
+    telefone = phone_nome.get()
+    dia = l_data.get()
+    estado = l_estado.get()
+    assunto = l_sobre.get()
 
     lista = [nome, email, telefone, dia, estado, assunto]
     if nome=='':
@@ -75,6 +75,89 @@ def inserir():
         widget.destroy()
 
     mostrar()
+
+#função atualizar
+global tree
+def atualizar():
+    try:
+        treev_dados = tree.focus()
+        treev_dicionario = tree.item(treev_dados)
+        tree_lista = treev_dicionario['values']
+
+        valor_id = tree_lista[0]
+        
+        e_nome.delete(0, 'end')
+        e_email.delete(0, 'end')
+        phone_nome.delete(0, 'end')
+        l_data.delete(0, 'end')
+        l_estado.delete(0, 'end')
+        l_sobre.delete(0, 'end')
+
+        e_nome.insert(0, tree_lista[1])
+        e_email.insert(0, tree_lista[2])
+        phone_nome.insert(0, tree_lista[3])
+        l_data.insert(0, tree_lista[4])
+        l_estado.insert(0, tree_lista[5])
+        l_sobre.insert(0, tree_lista[6])
+
+
+        ####função atualizar, fazer as caixas de respostas funcionar (KAROL)
+        def update():
+            nome = e_nome.get()
+            email = e_email.get()
+            telefone = phone_nome.get()
+            dia = l_data.get()
+            estado = l_estado.get()
+            assunto = l_sobre.get()
+
+            lista = [nome, email, telefone, dia, estado, assunto, valor_id]
+            if nome=='':
+                messagebox.showerror('Erro', 'Nome não pode estar vazio')
+            else:
+                atualizar_info(lista)
+                messagebox.showinfo('Sucesso', 'Os dados foram atualizados.')
+
+                e_nome.delete(0, 'end')
+                e_email.delete(0, 'end')
+                phone_nome.delete(0, 'end')
+                l_data.delete(0, 'end')
+                l_estado.delete(0, 'end')
+                l_sobre.delete(0, 'end')
+            for widget in frame_direita.winfo_children():
+                 widget.destroy()
+
+        mostrar()    
+         #botão atualizar
+        b_confirmar=Button(frame_baixo, text='Confirmar',command=update, width=10, font=('Ivy 7 bold'), bg=co2, relief='raised', overrelief='ridge')
+        b_confirmar.place(x=105, y=370)
+
+    except IndexError:
+        messagebox.showerror('Erro', 'Selecione um dos dados na tabela')
+
+
+ #deletar
+
+def deletar():
+    try:
+        treev_dados = tree.focus()
+        treev_dicionario = tree.item(treev_dados)
+        tree_lista = treev_dicionario['values']
+        
+        valor_id = [tree_lista[0]]
+
+        deletar_info(valor_id)
+        messagebox.showinfo('Excluido com sucesso')
+        for widget in frame_direita.winfo_children():
+             widget.destroy()
+        
+        mostrar()
+
+    except IndexError:
+        messagebox.showerror('Erro', 'Selecione um dos dados na tabela')
+
+
+
+
 
 
 
@@ -129,17 +212,19 @@ b_inserir=Button(frame_baixo, command=inserir, text='INSERIR', width=10, font=('
 b_inserir.place(x=15, y=340)
 
 #botão atualizar
-b_atualizar=Button(frame_baixo, text='ATUALIZAR', width=10, font=('Ivy 9 bold'), bg=co2, relief='raised', overrelief='ridge')
+b_atualizar=Button(frame_baixo, command=atualizar, text='ATUALIZAR', width=10, font=('Ivy 9 bold'), bg=co2, relief='raised', overrelief='ridge')
 b_atualizar.place(x=105, y=340)
 
 #botão deletar
-b_deletar=Button(frame_baixo, text='DELETAR', width=10, font=('Ivy 9 bold'), bg=co7, relief='raised', overrelief='ridge')
+b_deletar=Button(frame_baixo, command=deletar, text='DELETAR', width=10, font=('Ivy 9 bold'), bg=co7, relief='raised', overrelief='ridge')
 b_deletar.place(x=195, y=340)
 
 
 ####################### FRAME DIREITO ####################### (KAROL)
 
 def mostrar():
+
+    global tree
 
     lista = mostrar_info()
     #nome das colunas 

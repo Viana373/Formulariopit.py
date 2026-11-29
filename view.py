@@ -34,19 +34,23 @@ def mostrar_info():
     return lista
 
 
-'''
-lista = ['joao', 1]
+
 # Atualizar informacoes
-with con:
-    cur = con.cursor()
-    query = "UPDATE formulário SET nome =? WHERE id =? "
-    cur.execute(query,lista)
+def atualizar_info(i):
+    with con:
+        cur = con.cursor()
+        query = (
+            "UPDATE formulário SET "
+            "nome=?, email=?, celular=?, data_em=?, estado=?, assunto=?"
+            "WHERE id=?"
+        )
+        cur.execute(query,i)
 
 
-lista = [1]
+
 # Deletar informacao
-with con:
-    cur = con.cursor()
-    query = "DELETE FROM formulário WHERE id =? "
-    cur.execute(query, lista)
-'''
+def deletar_info(i):
+    with con:
+        cur = con.cursor()
+        query = "DELETE FROM formulário WHERE id =? "
+        cur.execute(query, i)
