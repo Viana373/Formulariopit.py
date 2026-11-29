@@ -18,8 +18,10 @@ co4 = "#FFC0CB" # rosa
 co5 = "#FFFFFF" # branco
 co6 = "#000000" #preto 
 co7 = "#808080" #cinza
-
-
+font_menor_ainda = 'Arial 7 bold'
+font_menor = 'Arial 9 bold'
+font_media = 'Arial 10 bold'
+font_maior = 'Arial 13 bold'
 
 ######### Criando janela de formulário ######## (KAROL)
 #bg é a cor de fundo
@@ -45,7 +47,7 @@ frame_direita.grid(row=0, column=1, rowspan=2, padx=1,pady=0, sticky=NSEW)
 
 ######### títulos do frame ########## (DÂMARIS)
 
-app_nome = Label(frame_cima, text='FORMULÁRIO P.I.T', anchor=NW, font=('Ivy 13 bold'), fg=co6, bg=co4, relief='flat')
+app_nome = Label(frame_cima, text='FORMULÁRIO P.I.T', anchor=NW, font=(font_maior), fg=co6, bg=co4, relief='flat')
 app_nome.place(x=10, y=20)
 
 ####função inserir, fazer as caixas de respostas funcionar (KAROL)
@@ -166,39 +168,39 @@ def deletar():
 
 ###nome###
 
-l_nome = Label(frame_baixo, text='NOME*', anchor=NW, font=('Ivy 10 bold'), fg=co6, bg=co5, relief='flat')
+l_nome = Label(frame_baixo, text='NOME*', anchor=NW, font=(font_media), fg=co6, bg=co5, relief='flat')
 l_nome.place(x=10, y=10)
 e_nome = Entry(frame_baixo,width=45, justify='left', relief='solid')
 e_nome.place(x=15, y=40)
 
 ##email##
-l_email = Label(frame_baixo, text='E-MAIL*', anchor=NW, font=('Ivy 10 bold'), fg=co6, bg=co5, relief='flat')
+l_email = Label(frame_baixo, text='E-MAIL*', anchor=NW, font=(font_media), fg=co6, bg=co5, relief='flat')
 l_email.place(x=10, y=70)
 e_email = Entry(frame_baixo,width=45, justify='left', relief='solid')
 e_email.place(x=15, y=100)
 
 #telefone
-phone_nome = Label(frame_baixo, text='TELEFONE*', anchor=NW, font=('Ivy 10 bold'), fg=co6, bg=co5, relief='flat')
+phone_nome = Label(frame_baixo, text='TELEFONE*', anchor=NW, font=(font_media), fg=co6, bg=co5, relief='flat')
 phone_nome.place(x=10, y=130)
 phone_nome = Entry(frame_baixo,width=45, justify='left', relief='solid')
 phone_nome.place(x=15, y=160)
 
 
 #data # biblioteca externa (KAROL)
-l_data = Label(frame_baixo, text='DATA*', anchor=NW, font=('Ivy 10 bold'), fg=co6, bg=co5, relief='flat')
+l_data = Label(frame_baixo, text='DATA*', anchor=NW, font=(font_media), fg=co6, bg=co5, relief='flat')
 l_data.place(x=10, y=190)
 l_data = DateEntry(frame_baixo,width=12, background='darkblue', foreground='white', borderwidth=2, year=2026)
 l_data.place(x=15, y=220)
 
 #ESTADO (DAMARIS)
-l_estado = Label(frame_baixo, text='ESTADO', anchor=NW, font=('Ivy 10 bold'), fg=co6, bg=co5, relief='flat')
+l_estado = Label(frame_baixo, text='ESTADO', anchor=NW, font=(font_media), fg=co6, bg=co5, relief='flat')
 l_estado.place(x=160, y=190)
 l_estado = Entry(frame_baixo,width=20, justify='left', relief='solid')
 l_estado.place(x=160, y=220)
 
 
 #SOBRE (DAMARIS)
-l_sobre = Label(frame_baixo, text='INFORMAÇÃO EXTRA', anchor=NW, font=('Ivy 10 bold'), fg=co6, bg=co5, relief='flat')
+l_sobre = Label(frame_baixo, text='INFORMAÇÃO EXTRA', anchor=NW, font=(font_media), fg=co6, bg=co5, relief='flat')
 l_sobre.place(x=15, y=260)
 l_sobre = Entry(frame_baixo,width=45, justify='left', relief='solid')
 l_sobre.place(x=15, y=290)
@@ -208,15 +210,15 @@ l_sobre.place(x=15, y=290)
 
 ############### INSERINDO BOTÕES ############# (KAROL)
 #botão inserir
-b_inserir=Button(frame_baixo, command=inserir, text='INSERIR', width=10, font=('Ivy 9 bold'), bg=co3, relief='raised', overrelief='ridge')
+b_inserir=Button(frame_baixo, command=inserir, text='INSERIR', width=10, font=(font_menor), bg=co3, relief='raised', overrelief='ridge')
 b_inserir.place(x=15, y=340)
 
 #botão atualizar
-b_atualizar=Button(frame_baixo, command=atualizar, text='ATUALIZAR', width=10, font=('Ivy 9 bold'), bg=co2, relief='raised', overrelief='ridge')
+b_atualizar=Button(frame_baixo, command=atualizar, text='ATUALIZAR', width=10, font=(font_menor), bg=co2, relief='raised', overrelief='ridge')
 b_atualizar.place(x=105, y=340)
 
 #botão deletar
-b_deletar=Button(frame_baixo, command=deletar, text='DELETAR', width=10, font=('Ivy 9 bold'), bg=co7, relief='raised', overrelief='ridge')
+b_deletar=Button(frame_baixo, command=deletar, text='DELETAR', width=10, font=(font_menor), bg=co7, relief='raised', overrelief='ridge')
 b_deletar.place(x=195, y=340)
 
 
